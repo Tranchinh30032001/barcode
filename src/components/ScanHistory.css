@@ -1,0 +1,83 @@
+.history-empty {
+  text-align: center;
+  color: #888;
+  padding: 24px 0;
+  font-size: 0.9rem;
+}
+
+.history-container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.history-title {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ccc;
+}
+
+.history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  animation: slide-in 0.2s ease;
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.history-format {
+  background: #333;
+  color: #aaa;
+  border-radius: 4px;
+  padding: 2px 5px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.history-text {
+  flex: 1;
+  font-family: monospace;
+  word-break: break-all;
+  color: #eee;
+}
+
+.history-time {
+  color: #666;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.history-copy {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+
+.history-copy:hover {
+  background: rgba(255,255,255,0.1);
+}
